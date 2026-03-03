@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — PingLossMap</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #F0F4F8;
+            color: #263238;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #1565C0;
+            color: white;
+            padding: 40px 24px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            font-size: 1rem;
+            opacity: 0.85;
+        }
+
+        .container {
+            max-width: 760px;
+            margin: 40px auto;
+            padding: 0 24px 60px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 32px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #1565C0;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        h2 .icon { font-size: 1.3rem; }
+
+        p {
+            font-size: 0.95rem;
+            color: #37474F;
+            margin-bottom: 10px;
+        }
+
+        p:last-child { margin-bottom: 0; }
+
+        ul {
+            padding-left: 20px;
+            margin-top: 8px;
+        }
+
+        li {
+            font-size: 0.95rem;
+            color: #37474F;
+            margin-bottom: 6px;
+        }
+
+        .highlight {
+            background: #E3F2FD;
+            border-left: 4px solid #1565C0;
+            border-radius: 0 8px 8px 0;
+            padding: 14px 18px;
+            margin-top: 12px;
+            font-size: 0.9rem;
+            color: #1565C0;
+            font-weight: 500;
+        }
+
+        .updated {
+            text-align: center;
+            font-size: 0.85rem;
+            color: #90A4AE;
+            margin-bottom: 24px;
+        }
+
+        a { color: #1565C0; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+
+        footer {
+            text-align: center;
+            font-size: 0.82rem;
+            color: #90A4AE;
+            padding-bottom: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>&#128225; PingLossMap</h1>
+    <p>Privacy Policy</p>
+</header>
+
+<div class="container">
+
+    <p class="updated">Last updated: February 26, 2026</p>
+
+    <div class="card">
+        <h2><span class="icon">&#128203;</span> Overview</h2>
+        <p>
+            PingLossMap ("the App") is a network quality monitoring application developed by Amir Nurgozhin.
+            This Privacy Policy explains what data the App collects, how it is used, and your rights regarding that data.
+        </p>
+        <div class="highlight">
+            We do not collect, transmit, or share any personal data with third parties.
+            All data stays on your device.
+        </div>
+    </div>
+
+    <div class="card">
+        <h2><span class="icon">&#128205;</span> Location Data</h2>
+        <p>The App requests access to your device's precise location (GPS) for the following purpose only:</p>
+        <ul>
+            <li>To tag each network measurement with GPS coordinates</li>
+            <li>To display measurements on an interactive map</li>
+            <li>To generate heatmaps of network quality in your area</li>
+        </ul>
+        <p style="margin-top: 12px;">
+            Location data is processed <strong>locally on your device only</strong>.
+            It is never transmitted to any server, cloud service, or third party.
+        </p>
+        <p>
+            When GPS signal is unavailable (indoors), the App may use Wi-Fi or cellular network positioning
+            as a fallback. This is handled entirely by Android's built-in location services and follows
+            the same privacy rules — data stays on your device.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2><span class="icon">&#128190;</span> Data Storage</h2>
+        <p>Measurement data (ping, packet loss, GPS coordinates) is saved exclusively to:</p>
+        <div class="highlight">&#128193; /storage/emulated/0/Download/TcpHeatMap/</div>
+        <p style="margin-top: 12px;">
+            These files (CSV and GeoJSON format) are stored locally on your device.
+            You have full control over them — you can view, share, or delete them at any time
+            using the <strong>DELETE</strong> button inside the App or your device's file manager.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2><span class="icon">&#127758;</span> Network Access</h2>
+        <p>
+            The App connects to the IP address or domain you manually enter in order to measure
+            TCP ping latency and packet loss. This is the core functionality of the App.
+        </p>
+        <p>
+            The App does <strong>not</strong> make any background network requests unrelated to measurements.
+            No analytics, no crash reporting, no advertising SDKs are included.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2><span class="icon">&#128179;</span> Purchases (PRO version)</h2>
+        <p>
+            The App offers a one-time in-app purchase to unlock PRO features.
+            All purchase transactions are processed by <strong>Google Play Billing</strong>.
+            We do not collect or store any payment information.
+            For questions about payments, refer to
+            <a href="https://support.google.com/googleplay/answer/2479637" target="_blank">Google Play's policies</a>.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2><span class="icon">&#128683;</span> What We Do NOT Collect</h2>
+        <ul>
+            <li>We do not collect your name, email, or any personal identifiers</li>
+            <li>We do not use advertising or analytics SDKs</li>
+            <li>We do not track your usage behavior</li>
+            <li>We do not share any data with third parties</li>
+            <li>We do not upload your location or measurement data to any server</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2><span class="icon">&#128274;</span> Permissions Used</h2>
+        <ul>
+            <li><strong>ACCESS_FINE_LOCATION</strong> — GPS coordinates for map tagging</li>
+            <li><strong>ACCESS_COARSE_LOCATION</strong> — Wi-Fi/cell fallback when GPS unavailable</li>
+            <li><strong>INTERNET</strong> — TCP ping measurements to user-specified hosts</li>
+            <li><strong>FOREGROUND_SERVICE</strong> — Background data collection while screen is off</li>
+            <li><strong>WAKE_LOCK</strong> — Prevents device sleep during active collection</li>
+            <li><strong>POST_NOTIFICATIONS</strong> — Status notification during data collection</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2><span class="icon">&#128100;</span> Children's Privacy</h2>
+        <p>
+            This App is not directed to children under the age of 13.
+            We do not knowingly collect personal information from children.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2><span class="icon">&#9999;&#65039;</span> Changes to This Policy</h2>
+        <p>
+            We may update this Privacy Policy from time to time.
+            Any changes will be reflected on this page with an updated date.
+            Continued use of the App after changes constitutes acceptance of the new policy.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2><span class="icon">&#128236;</span> Contact</h2>
+        <p>If you have any questions about this Privacy Policy, please contact us:</p>
+        <p>
+            <strong>Developer:</strong>Ardan Nurgozhin<br>
+            <strong>Email:</strong> <a href="mailto:nurgozhin@gmail.com">nurgozhin@gmail.com</a>
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    &copy; 2026 PingLossMap &nbsp;&bull;&nbsp; Amir Nurgozhin &nbsp;&bull;&nbsp; All rights reserved
+</footer>
+
+</body>
+</html>
