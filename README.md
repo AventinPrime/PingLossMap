@@ -63,7 +63,7 @@ PingLossMap is an Android app for network administrators and engineers who need 
 
 ## Download
 
-> 🔗 *Google Play link coming soon*
+> 🔗 [*Google Play link*](https://play.google.com/store/apps/details?id=com.nurgozhin.pinglossmap&pcampaignid=web_share)
 
 ---
 
